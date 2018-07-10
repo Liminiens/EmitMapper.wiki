@@ -183,7 +183,6 @@ Assert.AreEqual(-1, d.i);
 If you don't want to map some fields or properties use method `IgnoreMembers`:
 
 ```csharp
-[TestMethod]
 public class B
 {
 	public string str1 = "B::str1";
@@ -194,6 +193,7 @@ public class A
 	public string str1 = "A::str1";
 }
 
+[TestMethod]
 public void GeneralTests_Ignore()
 {
 	var a = ObjectMapperManager.DefaultInstance.GetMapper<B, A>(
