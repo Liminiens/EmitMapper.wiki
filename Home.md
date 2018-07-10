@@ -2,3 +2,5 @@ Powerful customisable tool for mapping entities to each other. Entities can be p
 
 Supported platforms:
  - NETStandard 2.0
+
+Documentation is mostly from [codeplex](https://archive.codeplex.com/?p=emitmapper).
