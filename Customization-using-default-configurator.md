@@ -289,7 +289,7 @@ Assert.IsNull(a.a2.fld3); // deep map
 
 # Names matching
 
-If member names of source object don't exactly match to member names of destination object (for example, destination names can have prefix "m_") you can define a function which matches names using method `MatchMembers`
+If member names of source object don't exactly match to member names of destination object (for example, destination names can have prefix `m_`) you can define a function which matches names using method `MatchMembers`
 
 ```csharp
 public class Source
