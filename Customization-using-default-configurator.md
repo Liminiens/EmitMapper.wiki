@@ -248,7 +248,7 @@ public void ConstructByTest()
 }
 ```
 
-#Shallow and deep mapping
+# Shallow and deep mapping
 
 If a field of destination object is the same type as field of source object and this type is complex then the field can be copied by reference (shallow copying) or for the destination field can be constructed separate object and then all nested fields and properties will be copied recursively (deep copying). This behavior can be defined using methods `ShallowMap` or `DeepMap`
 
